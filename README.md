@@ -2,46 +2,48 @@
 
 ## 👋🏼 About Me
 
-Passionate about robotics and technology, I am a Computer Engineering student and an intern at MWF Dynamics, where I work with baremetal programming of microprocessors, currently focusing on Texas Instruments devices. Additionally, I am the software captain of the Goytaborgs robotics team, contributing to the development of autonomous robots.
+Computer Engineer with hands-on experience in **ROS 2**, **PX4 Autopilot**, **embedded systems**, **bare-metal programming**, and **computer vision**. At **MWF Dynamics**, I work on autonomous robotics, firmware, companion computer integration, and network/hardware bring-up. I am also a longtime member and former Software Captain of the **Goytaborgs** robotics team, where I worked on embedded firmware, PCB development leadership, and bio-inspired SLAM.
 
 ## 💻 Languages and Tools
 
 <div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="40"/> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="50" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="50" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" width="50" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS" width="50" height="40"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ros/ros-original-wordmark.svg" alt="ROS 2" width="50" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="50" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="50" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" width="50" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" width="50" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="50" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="50" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ros/ros-original-wordmark.svg" alt="Ros" width="50" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-plain.svg" alt="json" width="50" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/yaml/yaml-original.svg"
-  alt="yaml" width="50" height="40"/>
-
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-plain.svg" alt="JSON" width="50" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yaml/yaml-original.svg" alt="YAML" width="50" height="40"/>
 </div>
-</br>
+
+<br/>
+
 <div>
-    <a href="https://github.com/Heverton-Souza">
-        <img loading="lazy" height="130em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heverton-Souza&layout=compact&langs_count=7&theme=dracula"/>
-        <img loading="lazy" height="130em" src="https://github-readme-stats.vercel.app/api?username=Heverton-Souza&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-    </a>
+  <img src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/PX4%20-1E1E1E?style=for-the-badge" alt="PX4"/>
+  <img src="https://img.shields.io/badge/FreeRTOS-005A9C?style=for-the-badge" alt="FreeRTOS"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Embedded%20Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Embedded Linux"/>
 </div>
 
 ## 💡 Highlighted Projects
 
-- **🤖 Autonomous Robot Development with ROS2:** I used ROS2 to integrate sensors and actuators into autonomous robots, creating efficient and scalable solutions. I worked on the communication between the robot components, ensuring robust and functional systems.
-
-- **🦾 Goytaborgs Robotics Team:** At Goytaborgs, I developed programming skills and learned ROS2 for controlling autonomous robots. I also gained knowledge about PCB electronics and contributed to the development of the [team's website](https://goytaborgs.com.br/), promoting our projects.
+- **🚢 Autonomous Surface Vessel & Robotics (MWF Dynamics):** Multi-layer robotics and embedded work integrating **PX4** with companion computers (**Raspberry Pi 5**, **Jetson Orin Nano**) and **ROS 2**, 3D pose estimation using **ArUco / AprilTags**, and bare-metal work.
+- **🗺️ Bio-Inspired SLAM with OpenRatSLAM2 (TCC & Goytaborgs):** Implemented **OpenRatSLAM2** (a ROS 2 port of OpenRatSLAM) on a custom mobile robot with a **Raspberry Pi 4** and **ESP32** microcontrollers (using **micro-ROS** for sensor acquisition) to evaluate topological mapping and mitigate odometry drift under hardware constraints.
+- **🦾 Goytaborgs Robotics Team:** Contributed to distributed embedded firmware, circuit analysis, perception pipelines, software mentorship as former software captain, and the [team's website](https://goytaborgs.com.br/).
 
 ## 📚 Languages and Education
 
-- **🌍 Languages:** Portuguese, English
+- **🌍 Languages:** Portuguese (Native), English (Advanced)
 - **🏫 Education:**
-  - Technical High School with a Technical Course in Civil Construction at Instituto Federal Fluminense / Campos dos Goytacazes - RJ ✔️
-  - Computer Engineering at Instituto Federal Fluminense / Campos dos Goytacazes - RJ
+  - B.Sc. in Computer Engineering — Instituto Federal Fluminense (IFF), Campos dos Goytacazes - RJ ✔️
+  - Technical High School in Civil Construction — Instituto Federal Fluminense (IFF), Campos dos Goytacazes - RJ ✔️
 
 ## 💬 Social Media
 
